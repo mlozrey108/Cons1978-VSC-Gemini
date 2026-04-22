@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitución Española - Estudio Interactivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="color-configurator">
+        <div class="config-panel">
+            <p>Personaliza los colores</p>
+            <div class="color-inputs">
+                <label for="color-primary">Principal:</label>
+                <input type="color" id="color-primary" value="#3498db">
+                <label for="color-background">Fondo:</label>
+                <input type="color" id="color-background" value="#ecf0f1">
+                <label for="color-text">Texto:</label>
+                <input type="color" id="color-text" value="#2c3e50">
+            </div>
+        </div>
+        <button id="config-toggle-btn">🎨</button>
+    </div>
+
+    <header>
+        <h1>Constitución Española de 1978</h1>
+        <p>Estudio Interactivo</p>
+    </header>
+
+    <main id="app-container">
+        <div class="progress-container">
+            <div class="progress-bar-outer">
+                <div id="progress-bar" class="progress-bar-inner"></div>
+            </div>
+            <span id="progress-text">Progreso: 0%</span>
+        </div>
+
+        <nav id="chapters-nav"></nav>
+
+        <article id="content-area">
+            <div id="chapter-content">
+                <h2>Bienvenido</h2>
+                <p>Selecciona un capítulo para comenzar tu estudio de la Constitución Española.</p>
+            </div>
+            <div id="quiz-area" class="hidden"></div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
